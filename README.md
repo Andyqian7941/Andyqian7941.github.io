@@ -1,2 +1,2 @@
-# Andyqian7941.github.io
+# zexuanqian.github.io
 Academic homepage of Zexuan Qian
